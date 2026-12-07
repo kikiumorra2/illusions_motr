@@ -24,7 +24,7 @@ module.exports = {
     stylelint: {},
   },
   publicPath:
-    process.env.NODE_ENV === "production" && process.env.REPO_NAME
-      ? "/" + process.env.REPO_NAME + "/"
+    process.env.NODE_ENV === "production"
+      ? "/illusions_motr/"
       : "/",
 };
